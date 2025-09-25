@@ -1,0 +1,13 @@
+:root{
+    --primary-color: #0097fc;
+    --secondary-color: #d91fdf;
+    --text-color: #221efa;
+    --background-color: #e81b1b;
+}
+
+.bg-primary-color {
+    background-color: var(--primary-color);
+}
+.text-secondary-color {
+    color: var(--secondary-color);
+}
